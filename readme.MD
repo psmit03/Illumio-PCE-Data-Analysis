@@ -246,6 +246,7 @@ GET /api/versions
 
 ## Project Structure
 
+```
 illumio-pce-analyzer/
 ├── app/
 │ ├── api/
@@ -275,6 +276,7 @@ illumio-pce-analyzer/
 ├── .env.example # Environment variable template
 ├── .env.local # Your local environment variables (create this)
 └── package.json # Dependencies and scripts
+```
 
 ## Troubleshooting
 
